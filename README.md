@@ -104,4 +104,4 @@ Works on all modern browsers (Chrome, Firefox, Safari, Edge).
 
 ---
 
-Made with ❤️ for Christmas 2024
+Made with ❤️ for Christmas 2025
