@@ -26,8 +26,8 @@ const HeroSection = () => {
       <div className="hero-content">
         <div className="hero-image-container">
           <img 
-            src="images/hero-yana.png"
-            alt="Yana" 
+            src="images/hero-sia.png"
+            alt="Sia" 
             className="hero-image"
           />
         </div>

@@ -1,4 +1,4 @@
-# Merry Christmas Yana! 🎄
+# Merry Christmas Sia! 🎄
 
 A quirky and fun Christmas website built with React + Vite, featuring floating sticker animations and a special message.
 
@@ -104,4 +104,4 @@ Works on all modern browsers (Chrome, Firefox, Safari, Edge).
 
 ---
 
-Made with ❤️ for Christmas 2024
+Made with ❤️ for Christmas 2025

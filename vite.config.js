@@ -5,8 +5,8 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   // IMPORTANT: Update this base path to match your GitHub repository name
-  // If your repo is "merry-christmas-yana", change it to '/merry-christmas-yana/'
+  // If your repo is "merry-christmas-sia", change it to '/merry-christmas-sia/'
   // If deploying to root domain, use '/' instead
-  base: '/Merry-Christmas-Yana/',
+  base: '/Merry-Christmas-Sia/',
 })
 

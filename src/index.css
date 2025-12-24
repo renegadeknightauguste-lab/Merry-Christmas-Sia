@@ -7,8 +7,9 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     overflow-x: hidden;
-    background: linear-gradient(135deg, #F5F0E8 0%, #F0E8DC 100%);
+    background: linear-gradient(135deg, #722F37 0%, #2D0F14 100%);
     min-height: 100vh;
+    color: #F5E6E8;
 }
 
 #root {

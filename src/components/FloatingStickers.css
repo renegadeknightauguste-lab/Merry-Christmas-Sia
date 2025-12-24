@@ -12,7 +12,7 @@
 .sticker {
     position: absolute;
     font-size: 4rem;
-    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 15px rgba(114, 47, 55, 0.4));
     animation: float 6s ease-in-out infinite;
     cursor: pointer;
     transition: transform 0.3s ease;
@@ -31,12 +31,20 @@
 
 .sticker img,
 .sticker-image {
-    width: 150px;
-    height: 150px;
+    width: 100px;
+    height: 100px;
     object-fit: contain;
-    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 15px rgba(114, 47, 55, 0.4));
     display: block;
     user-select: none;
+}
+
+.sticker-emoji {
+    font-size: 4rem;
+    display: block;
+    user-select: none;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 15px rgba(114, 47, 55, 0.4));
+    line-height: 1;
 }
 
 @keyframes float {
@@ -73,8 +81,12 @@
     
     .sticker img,
     .sticker-image {
-        width: 80px;
-        height: 80px;
+        width: 50px;
+        height: 50px;
+    }
+    
+    .sticker-emoji {
+        font-size: 2.5rem;
     }
     
     /* Adjust sticker positions for mobile to avoid content overlap */
@@ -102,8 +114,12 @@
 @media (max-width: 480px) {
     .sticker img,
     .sticker-image {
-        width: 60px;
-        height: 60px;
+        width: 50px;
+        height: 50px;
+    }
+    
+    .sticker-emoji {
+        font-size: 2rem;
     }
     
     /* Further adjust for very small screens */

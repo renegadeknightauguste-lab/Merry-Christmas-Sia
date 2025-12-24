@@ -4,7 +4,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(232, 221, 204, 0.95);
+    background: rgba(45, 15, 20, 0.95);
     backdrop-filter: blur(10px);
     z-index: 1000;
     display: flex;
@@ -14,13 +14,14 @@
 }
 
 .orientation-prompt {
-    background: rgba(255, 255, 255, 0.98);
+    background: rgba(114, 47, 55, 0.95);
     border-radius: 20px;
     padding: 2.5rem 2rem;
     text-align: center;
     max-width: 300px;
-    box-shadow: 0 20px 60px rgba(90, 78, 66, 0.3);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 40px rgba(114, 47, 55, 0.4);
     animation: slideUp 0.4s ease-out;
+    border: 1px solid rgba(168, 58, 74, 0.3);
 }
 
 .orientation-icon {
@@ -31,22 +32,24 @@
 
 .orientation-prompt h3 {
     font-size: 1.5rem;
-    color: #5A4E42;
+    color: #F5E6E8;
     margin-bottom: 0.75rem;
     font-weight: bold;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
 }
 
 .orientation-prompt p {
     font-size: 1rem;
-    color: #6B5F52;
+    color: #E8D4D6;
     line-height: 1.6;
     margin-bottom: 1.5rem;
 }
 
 .orientation-arrow {
     font-size: 3rem;
-    color: #8B7D6B;
+    color: #F5E6E8;
     animation: rotateArrow 1.5s ease-in-out infinite;
+    text-shadow: 0 0 10px rgba(168, 58, 74, 0.6);
 }
 
 @keyframes fadeIn {
@@ -104,4 +107,5 @@
         display: none;
     }
 }
+
 

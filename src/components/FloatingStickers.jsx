@@ -2,10 +2,10 @@ import { useState } from 'react'
 import './FloatingStickers.css'
 
 const STICKERS = [
-  { id: 3, image: 'stickers/yana-love.png', position: { left: '2%', top: '10%' }, delay: 1 },
-  { id: 4, image: 'stickers/yana-pasko1.png', position: { right: '2%', top: '10%' }, delay: 1.5 },
-  { id: 7, image: 'stickers/yana-pasko2.png', position: { left: '2%', top: '60%' }, delay: 3 },
-  { id: 8, image: 'stickers/yana-selfie.png', position: { right: '2%', top: '60%' }, delay: 3.5 }
+  { id: 3, emoji: '🍷', position: { left: '7%', top: '15%' }, delay: 1 },
+  { id: 4, emoji: '🍷', position: { right: '7%', top: '15%' }, delay: 1.5 },
+  { id: 7, emoji: '❤️', position: { left: '10%', top: '60%' }, delay: 3 },
+  { id: 8, emoji: '❤️', position: { right: '10%', top: '60%' }, delay: 3.5 }
 ]
 
 const FloatingStickers = () => {
@@ -45,11 +45,7 @@ const FloatingStickers = () => {
             onMouseEnter={() => setHoveredSticker(sticker.id)}
             onMouseLeave={() => setHoveredSticker(null)}
           >
-            <img 
-              src={sticker.image} 
-              alt={`Sticker ${sticker.id}`}
-              className="sticker-image"
-            />
+            <span className="sticker-emoji">{sticker.emoji}</span>
           </div>
         )
       })}
